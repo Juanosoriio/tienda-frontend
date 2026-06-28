@@ -1,0 +1,24 @@
+/* Estilos globales para toda la aplicación */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f0;
+  color: #333;
+}
+
+/* Variables de color reutilizables */
+:root {
+  --verde-principal: #2e7d32;
+  --verde-claro: #4caf50;
+  --verde-hover: #1b5e20;
+  --rojo: #d32f2f;
+  --rojo-hover: #b71c1c;
+  --gris-claro: #f5f5f5;
+  --blanco: #ffffff;
+  --sombra: 0 2px 8px rgba(0,0,0,0.12);
+}
